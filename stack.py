@@ -12,7 +12,7 @@ class Stack:
 
     def push(self,data):
         if self.top is None:
-            self.top=None(data)
+            self.top=Node(data)
         else:
             node=Node(data)
             node.next=self.top
